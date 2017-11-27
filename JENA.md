@@ -8,4 +8,4 @@ JENA is a [Triple-store-DB](./Triple-Store-DB), using [RDF](./RDF)
 
 ### Use that DB with Docker and IntelliJ
 
-_pending..._
+https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing
