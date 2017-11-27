@@ -1,0 +1,46 @@
+# SQUIRREL - PG Subgroup Crawler
+
+Welcome to the Wiki of our Subgroup. Here you should find all information about our project :)
+
+## Project members
+
+- [**Philipp Heinisch**](https://philippheinisch.de)
+  - E-Mail: philipp.heinisch@googlemail.com
+  - Tel: 015253436892
+  - in Slack
+- Varun ​Eranki
+  - E-Mail: varun.maitreya@gmail.com
+  - Tel: 17640436402
+  - in Slack
+- Waleed ​ ​Bin ​ ​Arshad
+  - E-Mail: waleedshah10@gmail.com
+  - Tel: 015753243923
+  - in Slack
+- Meher Vivek Dheram
+  - E-Mail: vivekdheram@gmail.com
+  - Tel: _???_
+  - in Slack
+- Philip ​ Frerk
+  - E-Mail: pfrerk@mail.upb.de
+  - Tel: 017645945047
+  - in Slack
+- Matthias​ ​Dürksen
+  - E-Mail: mattdk@mail.upb.de
+  - Tel: 01639020847
+  - in Slack
+- _Michael ​ ​Röder_ (Mentor)
+  - E-Mail: michael.roeder@uni-paderborn.de
+  - Tel: ???
+  - not in Slack
+
+## Important links
+
+1. [Google Drive](https://drive.google.com/open?id=0B1DPeuQ_uqmsU1JyTVBCSmN4b0U)
+  - [Prerequirements](https://goo.gl/yAorQC)
+1. [Slack](https://247factchecking.slack.com/messages/C7G7E0Y0N/)
+1. [Taiga](https://tree.taiga.io/project/philipf-pg/)
+1. GIT
+  - [Michael's Resporitory](https://github.com/dice-group/Squirrel)
+  - [our old Resporitory](https://github.com/phhei/Subgroup-SQUIRREL)
+  - [our not actual Respository](https://github.com/ph1l1pF/Squirrel_Subgroup_Final)
+  - [our now actual Resporitory](https://github.com/varunmaitreya/Squirrel)
