@@ -1,0 +1,3 @@
+pending...
+
+See the specific example of a triple-Store-DB: [JENA](./JENA)
