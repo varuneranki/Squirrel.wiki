@@ -11,6 +11,8 @@ If you want to offer a service, that you can access with the browser, then you n
 Glassfish has a bigger offer than Tomcat and it's good to use^^
 > GlassFish is an open-source application server project started by Sun Microsystems for the Java EE platform and now sponsored by Oracle Corporation. The supported version is called Oracle GlassFish Server. GlassFish is free software, [...]
 
+***
+
 ### Use Glassfish...
 
 To access a running Glassfish, use your browser:
@@ -87,3 +89,17 @@ Some general links:
 
 - [Why Glassfish is fine](https://stackoverflow.com/questions/23614238/deploying-simple-rest-example-on-glassfish-4-0#23615836)
 - [Simple approach with maven](http://www.andygibson.net/blog/article/simple-restful-web-services-with-glassfish/)
+
+***
+
+### Troubleshooting Glassfish
+
+#### Immetially after I start Glassfish, I get a NullPointerException - always
+
+`thread "main" java.lang.nullpointerexception at com.sun.enterprise.module.common_impl.abstractmodulesregistryimpl.initializeservicelocator`
+
+If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your PC. This two are enemies - will be solved in Glassfish version [5.0.1.](http://download.oracle.com/glassfish/5.0.1/nightly). A Workareound is:
+
+1. go to `.\glassfish5\glassfish\config`
+1. edit the _asenv.bat_ by adding the line: `set AS_JAVA=C:\Program Files\Java\[Folder_jdk1.8]`
+1. edit the _asenv.config_ by adding the line: `AS_JAVA=C:\Program Files\Java\[Folder_jdk1.8]`
