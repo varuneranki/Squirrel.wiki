@@ -24,4 +24,20 @@ Only the IntelliJ Ultimate Version supports the development of Web services. Yes
 
 There is a YouTube-Video, that explains how to set up a Web Server Configuration: [Run](https://www.youtube.com/watch?v=D3nnjmK1GwE&t=143s)
 
-#### ... with the cmd and Docker
+You can use for your first application this [tutorial](https://spring.io/guides/gs/rest-service/). You'll use the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) (very common) and as Framework (nice-to-have-on-the-top) [Spring](https://spring.io/).
+
+````java
+@SpringBootApplication
+[...]
+public static void main(String[] args) { SpringApplication.run(Application.class, args); }
+[...]
+@RestController
+[...]
+ @RequestMapping("/greeting")
+    public Greeting greeting(@RequestParam(value="name", defaultValue="World") String name) {
+        return new Greeting(counter.incrementAndGet(),
+                            String.format(template, name));
+    }
+````
+
+#### ... with the cmd and [Docker](https://github.com/varunmaitreya/Squirrel/wiki/Docker)
