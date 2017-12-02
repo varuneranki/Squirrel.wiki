@@ -105,3 +105,5 @@ If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your P
 1. edit the _asenv.config_ by adding the line: `AS_JAVA=C:\Program Files\Java\[Folder_jdk1.8]`
 
 #### Why have my SPRING application no influence to the Web server? (e.g. you have a `@RequestMapping("/greeting")`, but http://localhost:8080/greeting receives a 404)
+
+Problem: `Artifact hello: Waiting for server connection to start artifact deployment...`
