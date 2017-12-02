@@ -94,12 +94,14 @@ Some general links:
 
 ### Troubleshooting Glassfish
 
-#### Immetially after I start Glassfish, I get a NullPointerException - always
+#### Immediately after I start Glassfish, I get a NullPointerException - always
 
 `thread "main" java.lang.nullpointerexception at com.sun.enterprise.module.common_impl.abstractmodulesregistryimpl.initializeservicelocator`
 
-If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your PC. This two are enemies - will be solved in Glassfish version [5.0.1.](http://download.oracle.com/glassfish/5.0.1/nightly). A Workareound is:
+If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your PC. These are two are enemies - will be solved in Glassfish version [5.0.1.](http://download.oracle.com/glassfish/5.0.1/nightly). A Workaround is:
 
 1. go to `.\glassfish5\glassfish\config`
 1. edit the _asenv.bat_ by adding the line: `set AS_JAVA=C:\Program Files\Java\[Folder_jdk1.8]`
 1. edit the _asenv.config_ by adding the line: `AS_JAVA=C:\Program Files\Java\[Folder_jdk1.8]`
+
+#### Why have my SPRING application no influence to the Web server? (e.g. you have a `@RequestMapping("/greeting")`, but http://localhost:8080/greeting receives a 404)
