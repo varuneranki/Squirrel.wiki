@@ -21,7 +21,7 @@
 
 - we meet every Monday 9 am to 5 pm in O4
   - including a lunch break, general PG meeting and so on => 5,5h _Work together meetings_
-- 5 h _Fully non-binding_
+- 5h _Fully non-binding_
   - to control our time investment, use the [Timesheet](https://drive.google.com/open?id=1tLv5yye0CVt1S2Gsgx81vQ4mRhqxVI2o)
     - if you work **(except our Monday meetings)**, write down your starting and end time and the hours of breaks in decimal (0,75h=45min)
     - upload your timesheet for every months in the beginning of the following months in your Orga-folder in Google Drive
