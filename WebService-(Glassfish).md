@@ -42,6 +42,10 @@ public static void main(String[] args) { SpringApplication.run(Application.class
     }
 ````
 
+#### ... with the cmd without Docker
+
+Read [this](https://docs.oracle.com/cd/E19798-01/821-1757/ghgjj/index.html)!
+
 #### ... with the cmd and [Docker](https://github.com/varunmaitreya/Squirrel/wiki/Docker)
 
 ##### Get the image
