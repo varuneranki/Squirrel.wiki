@@ -2,7 +2,7 @@
 
 ![Schema](https://docs.sitefinity.com/sf-images/default-source/developers-guide/webservicemodel.png?sfvrsn=0)
 
-If you want to offer a service, that you can access with the browser, then you need a Web Server (Application Server) including a Web Service. There are different Server implementation out there (because you want not to program each time HTTP-request-queues and so on from your own) like Tomcat or [Glassfish](https://javaee.github.io/glassfish/) <[Dowmload](http://download.oracle.com/glassfish/5.0/release/glassfish-5.0.zip)>. We decided to use Glassfish.
+If you want to offer a service, that you can access with the browser, then you need a Web Server (Application Server) including a Web Service. There are different Server implementation out there (because you want not to program each time HTTP-request-queues and so on from your own) like Tomcat or [Glassfish](https://javaee.github.io/glassfish/) <[Download](http://download.oracle.com/glassfish/5.0/release/glassfish-5.0.zip)>. We decided to use Glassfish.
 
 ## Glassfish
 
