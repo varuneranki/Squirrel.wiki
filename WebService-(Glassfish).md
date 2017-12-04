@@ -122,4 +122,4 @@ But a workaround is if you don't trust IntelliJ any more to do it with [command 
 </dependency>
 [...]
 <packaging>war</packaging>
-````)
+```` )
