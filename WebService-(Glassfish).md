@@ -22,7 +22,7 @@ To access a running Glassfish, use your browser:
 
 #### ... in IntelliJ
 
-Only the IntelliJ Ultimate Version supports the development of Web services. Yes, the license is expensive, but not [if you are a student](https://www.jetbrains.com/student/)!
+Only the IntelliJ Ultimate Version supports the development of Web Applications directly to the Web Application Servers in the Web service. Yes, the license is expensive, but not [if you are a student](https://www.jetbrains.com/student/)!
 
 There is a YouTube-Video, that explains how to set up a Web Server Configuration: [Run](https://www.youtube.com/watch?v=D3nnjmK1GwE&t=143s)
 
@@ -106,6 +106,6 @@ If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your P
 
 #### Why have my SPRING application no influence to the Web server? (e.g. you have a `@RequestMapping("/greeting")`, but http://localhost:8080/greeting receives a 404)
 
-Problem: `Artifact hello: Waiting for server connection to start artifact deployment...`
+Problem: `Artifact hello: Waiting for server connection to start artefact deployment...`. ends with a LoginException
 
-_Solution pending_
+First: Glassfish and the code itself is not the problem, but IntelliJ. IntelliJ can not connect to the running Glassfish server.
