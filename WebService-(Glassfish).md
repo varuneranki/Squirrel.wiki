@@ -114,7 +114,7 @@ Problem: `Artifact hello: Waiting for server connection to start artefact deploy
 
 First: Glassfish and the code itself is not the problem, but IntelliJ. IntelliJ can not connect to the running Glassfish server. But it works, if you follow this [entire description](https://www.jetbrains.com/help/idea/developing-a-java-ee-application.html).
 
-But a workaround is if you don't trust IntelliJ any more to do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with maven, if you created your project as a maven-project (take care about the _pom.xml_:
+But a workaround is if you don't trust IntelliJ any more to do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](https://github.com/varunmaitreya/Squirrel/wiki/mvn), if you created your project as a maven-project (take care about the _pom.xml_:
 ````xml
 <dependency>
   <groupId>org.springframework.boot</groupId>
