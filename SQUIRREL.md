@@ -100,7 +100,8 @@ work with the Triple store!
 
 ### Frontier
 
-_pending..._
+The frontier now keeps track of all currently working workers and recognizes if some worker is dead.
+What might be strange in the code: There is an interface called 'Frontier' which is implemented by both the classes 'FrontierImpl' and 'WorkerComponent'. So, the WorkerComponent is also a frontier for the worker.
 
 #### Worker
 
