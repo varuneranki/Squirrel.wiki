@@ -103,7 +103,7 @@ work with the Triple store!
 The frontier now keeps track of all currently working workers and recognizes if some worker is dead.
 What might be strange in the code: There is an interface called 'Frontier' which is implemented by both the classes 'FrontierImpl' and 'WorkerComponent'. So, the WorkerComponent is also a frontier for the worker.
 
-![](https://www.dropbox.com/s/4vuu3ao8nq222h0/uml.pdf?dl=0)
+![](https://philippheinisch.de/img/PG/uml_WorkerFrontier.png)
 
 #### Worker
 
