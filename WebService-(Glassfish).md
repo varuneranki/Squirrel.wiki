@@ -110,11 +110,14 @@ If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your P
 
 #### Why have my SPRING application no influence to the Web server? (e.g. you have a `@RequestMapping("/greeting")`, but http://localhost:8080/greeting receives a 404)
 
-Problem: `Artifact hello: Waiting for server connection to start artefact deployment...`. ends with a LoginException
+**Problem**: `Artifact hello: Waiting for server connection to start artefact deployment...`. ends with a LoginException
 
-First: Glassfish and the code itself is not the problem, but IntelliJ. IntelliJ can not connect to the running Glassfish server. But it works, if you follow this [entire description](https://www.jetbrains.com/help/idea/developing-a-java-ee-application.html).
+**Bug research**: Glassfish and the code itself is not the problem, but IntelliJ. IntelliJ cannot connect to the running Glassfish server. The problem is, that IntelliJ has hidden configurations, that disabled the WebService-Support by default.
 
-But a workaround is if you don't trust IntelliJ any more to do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](https://github.com/varunmaitreya/Squirrel/wiki/mvn), if you created your project as a maven-project (take care about the _pom.xml_:
+**Solution**: Please create a WebService-Project and implement there your stuff! Here is a [HowTo](https://www.jetbrains.com/help/idea/developing-a-java-ee-application.html).
+But then you will still have trouble to get your java programmed stuff via browser.
+
+**Final Solution/ Workaround**: you should not trust IntelliJ anymore - do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](https://github.com/varunmaitreya/Squirrel/wiki/mvn) if you created your project as a maven-project (take care of the _pom.xml_:
 ````xml
 <dependency>
   <groupId>org.springframework.boot</groupId>
