@@ -6,6 +6,8 @@ If you want to offer a service, that you can access with the browser, then you n
 
 ## Spring
 
+![Logo](https://spring.io/img/spring-logo-3b6f842fa77c3bea3bac17dbce36a101.png)
+
 A nice-to-have-on-the-top Framework is [Spring](https://spring.io/). But Spring is not only a Framework, it supplies all, what you're need: a Web service with your own java-logic as a jar! For that, we'll realize that with [maven](./mvn)!
 You can use for your first application this [tutorial](https://spring.io/guides/gs/rest-service/). You'll use the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) (very common).
 
