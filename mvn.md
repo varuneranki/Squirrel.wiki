@@ -5,8 +5,9 @@
 We need maven for
 > Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.
 building our project.
+So, maven is like an artefact-builder (packer), but independent from any IDE.
 
-For that, the **pom.xml** is relevant. For example, if you want to add a library (so you can use that via import this, see API):
+To realize that, the **pom.xml** is relevant. For example, if you want to add a library (so you can use that via import this, see API):
 
 1. download the zip of the library
 1. File > Project Structure > Add-Button (API-jar)
