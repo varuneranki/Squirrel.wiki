@@ -136,10 +136,6 @@ But then you will still have trouble to get your java programmed stuff via brows
 
 **Final Solution/ Workaround**: you should not trust IntelliJ anymore - do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](./mvn) if you created your project as a maven-project (take care of the _pom.xml_:
 ````xml
-<dependency>
-  <groupId>org.springframework.boot</groupId>
-  <artifactId>spring-boot-starter-web</artifactId>
-</dependency>
 [...]
 <packaging>war</packaging>
 ````
