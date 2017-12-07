@@ -2,9 +2,40 @@
 
 ![Schema](https://docs.sitefinity.com/sf-images/default-source/developers-guide/webservicemodel.png?sfvrsn=0)
 
-If you want to offer a service, that you can access with the browser, then you need a Web Server (Application Server) including a Web Service. There are different Server implementation out there (because you want not to program each time HTTP-request-queues and so on from your own) like Tomcat or [Glassfish](https://javaee.github.io/glassfish/) <[Download](http://download.oracle.com/glassfish/5.0/release/glassfish-5.0.zip)>. We decided to use Glassfish.
+If you want to offer a service, that you can access with the browser, then you need a Web Server (Application Server) including a Web Service. There are different Server implementation out there (because you want not to program each time HTTP-request-queues and so on from your own) like Tomcat or [Glassfish](https://javaee.github.io/glassfish/) <[Download](http://download.oracle.com/glassfish/5.0/release/glassfish-5.0.zip)>. ~~We decided to use Glassfish.~~
 
-## Glassfish
+## Spring
+
+A nice-to-have-on-the-top Framework is [Spring](https://spring.io/). But Spring is not only a Framework, it supplies all, what you're need: a Web service with your own java-logic as a jar! For that, we'll realize that with [maven](./mvn)!
+You can use for your first application this [tutorial](https://spring.io/guides/gs/rest-service/). You'll use the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) (very common).
+
+````java
+@SpringBootApplication
+[...]
+public static void main(String[] args) { SpringApplication.run(Application.class, args); }
+[...]
+@RestController
+[...]
+ @RequestMapping("/greeting")
+    public Greeting greeting(@RequestParam(value="name", defaultValue="World") String name) {
+        return new Greeting(counter.incrementAndGet(),
+                            String.format(template, name));
+    }
+````
+
+### Q&A
+
+#### Do I need the the [Spring Tool Suite](https://spring.io/tools)?
+
+No, not really, especially if you have IntelliJ. The Spring Tool Suite is based on Eclipse and Eclipse is not our friend. You can do all the stuff (except debugging with breakpoints) with the maven-generated jar in combination with rough Java-Container from [Docker](https://github.com/varunmaitreya/Squirrel/wiki/Docker#how-to-squirrel-intellij-and-docker) for example.
+
+### Troubleshooting Spring
+
+No problems were known...
+
+***
+
+## Glassfish _**(obsolete)**_
 
 ![Glassfish logo](http://www.opensourceazure.com/blog/wp-content/uploads/2012/04/glassfish.png)
 
@@ -25,22 +56,6 @@ To access a running Glassfish, use your browser:
 Only the IntelliJ Ultimate Version supports the development of Web Applications directly to the Web Application Servers in the Web service. Yes, the license is expensive, but not [if you are a student](https://www.jetbrains.com/student/)!
 
 There is a YouTube-Video, that explains how to set up a Web Server Configuration: [Run](https://www.youtube.com/watch?v=D3nnjmK1GwE&t=143s)
-
-You can use for your first application this [tutorial](https://spring.io/guides/gs/rest-service/). You'll use the [REST-API](https://en.wikipedia.org/wiki/Representational_state_transfer) (very common) and as Framework (nice-to-have-on-the-top) [Spring](https://spring.io/).
-
-````java
-@SpringBootApplication
-[...]
-public static void main(String[] args) { SpringApplication.run(Application.class, args); }
-[...]
-@RestController
-[...]
- @RequestMapping("/greeting")
-    public Greeting greeting(@RequestParam(value="name", defaultValue="World") String name) {
-        return new Greeting(counter.incrementAndGet(),
-                            String.format(template, name));
-    }
-````
 
 #### ... with the cmd without Docker
 
@@ -117,7 +132,7 @@ If you get this, you use the Glassfish version 5.0.0 and you've Java 9 on your P
 **Solution**: Please create a WebService-Project and implement there your stuff! Here is a [HowTo](https://www.jetbrains.com/help/idea/developing-a-java-ee-application.html).
 But then you will still have trouble to get your java programmed stuff via browser.
 
-**Final Solution/ Workaround**: you should not trust IntelliJ anymore - do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](https://github.com/varunmaitreya/Squirrel/wiki/mvn) if you created your project as a maven-project (take care of the _pom.xml_:
+**Final Solution/ Workaround**: you should not trust IntelliJ anymore - do it with [command line](https://github.com/varunmaitreya/Squirrel/wiki/WebService-(Glassfish)#-with-the-cmd-without-docker). For that, you need a .war-file, that you can load into the running Glassfish with `deploy myproject.war`. You can create a .war-file with [maven](./mvn) if you created your project as a maven-project (take care of the _pom.xml_:
 ````xml
 <dependency>
   <groupId>org.springframework.boot</groupId>
