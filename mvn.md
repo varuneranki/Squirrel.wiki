@@ -58,5 +58,5 @@ Try following (if you resolve the bug after a step, don't continue) - **in Windo
 1. Prove your environment variables (`M2_HOME`, `MAVEN_HOME`)
 1. delete the folder `_[USER\_HOME]_\.m2\repository` and try it again
 1. deinstall Java 9, install Java 8 (take care of the `JAVA_HOME` variable - you need the _jdk_)
-1. reset your OS to a state before you installed Maven and install Maven again (there is no uninstall in Maven)
+1. reset your OS to a state before you installed Maven and [install Maven again](./mvn#installing-maven-on-windows) (there is no uninstall in Maven)
 1. give up - try your luck with the IDE packager like the _Artifacts_ (you can find it in IntelliJ in Project Structure)
