@@ -1,0 +1,27 @@
+What is Ontology?
+
+An ontology (in information science) compartmentalizes the variables needed for some set of computations and establishes the relationships between them.
+
+![](https://image.slidesharecdn.com/ontologyonthewebv5-1211819750307053-8/95/ontologies-in-computer-science-and-on-the-web-23-728.jpg?cb=1211963940)
+
+RDF Schema (RDFS):
+
+It is extending RDF vocabulary to allow describing taxonomies of classes and properties. It also extends definitions for some of the elements of RDF, for example it sets the domain and range of properties and relates the RDF classes and properties into taxonomies using the RDFS vocabulary.
+
+Let us first illustrate the use of RDFS vocabulary on an example showing taxonomy of classes and properties and usage of range and domain of properties:
+
+    @prefix :     <http://www.example.org/sample.rdfs#> .
+    @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+    @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+    
+    :Dog      rdfs:subClassOf :Animal.
+    :Person   rdfs:subClassOf :Animal.
+    
+    :hasChild rdfs:range :Animal;
+              rdfs:domain :Animal.
+    :hasSon   rdfs:subPropertyOf :hasChild.
+    
+    :Max      a :Dog.
+    :Abel     a :Person.
+    :Adam     a :Person;
+              :hasSon :Abel.
