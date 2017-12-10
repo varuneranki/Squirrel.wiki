@@ -25,3 +25,11 @@ Let us first illustrate the use of RDFS vocabulary on an example showing taxonom
     :Abel     a :Person.
     :Adam     a :Person;
               :hasSon :Abel.
+
+List of classes defined and Properties : https://www.obitko.com/tutorials/ontologies-semantic-web/rdf-schema-rdfs.html
+
+Web Ontology Language OWL:
+
+OWL can be only syntactic extension of RDF/RDFS note that RDFS is both syntactic and semantic extension of RDF.
+
+OWL Example with RDF graph : https://www.obitko.com/tutorials/ontologies-semantic-web/owl-example-with-rdf-graph.html
