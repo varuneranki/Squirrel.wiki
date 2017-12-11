@@ -4,6 +4,8 @@ An ontology (in information science) compartmentalizes the variables needed for 
 
 ![](https://image.slidesharecdn.com/ontologyonthewebv5-1211819750307053-8/95/ontologies-in-computer-science-and-on-the-web-23-728.jpg?cb=1211963940)
 
+More details: https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html
+
 RDF Schema (RDFS):
 
 It is extending RDF vocabulary to allow describing taxonomies of classes and properties. It also extends definitions for some of the elements of RDF, for example it sets the domain and range of properties and relates the RDF classes and properties into taxonomies using the RDFS vocabulary.
