@@ -33,7 +33,7 @@ No, not really, especially if you have IntelliJ. The Spring Tool Suite is based 
 
 ### Troubleshooting Spring
 
-#### `org.springframework.beans.factory.BeanDefinitionStoreException: Failed to read candidate component class: URL[...`: My Application is not runing!
+#### `org.springframework.beans.factory.BeanDefinitionStoreException: Failed to read candidate component class: URL[...]`: My Application is not runing!
 
 You see, all starts with `** WARNING ** : Your ApplicationContext is unlikely to start due to a @ComponentScan of the default package.`
 
@@ -58,9 +58,9 @@ First, here is a list of points, that **NOT** trigger that error:
   - but Michael said, that Maven put only the dependencies for Spring into the jar and suggest to bring maven to pack the whole spring content into the jar (define more dependencies and unicorn stuff) - a big jar file
     - this is wrong
 - you don't use the `mvnw.cmd` (with the jar wrapper) from the [tutorial](https://spring.io/guides/gs/rest-service/)
-  - fine! This batch script is completely unnecessary and doesn't work if you not edit to `set MAVEN_CMD_LINE_ARGS=clean package`. The command `mvn clean package` is sufficient!
+  - fine! This batch script is completely unnecessary and doesn't work if you do not edit to `set MAVEN_CMD_LINE_ARGS=clean package`. The command `mvn clean package` is sufficient!
 - you have no `WEB-INF/mvc-servlet.xml`
-  - that's more intersting, but not the reason for the bug. Read futher information abiut this hint [here](http://www.baeldung.com/spring-beandefinitionstoreexception).
+  - that's more interesting, but not the reason for the bug. Read further information about this hint [here](http://www.baeldung.com/spring-beandefinitionstoreexception).
 
 **And here is the true reason**:
 
@@ -70,7 +70,7 @@ You have the `main`-Point (_Application.java_: @SpringBootApplication) in the de
 1. write here your Application.java ([->](https://stackoverflow.com/questions/28211049/spring-boot-gs-componentscan-and-classnotfoundexception-for-connectionfactory#28218315))
 1. now you must say maven, where the starting point is. For that, ass in the `pom.xml` in `properties` `<start-class>[packagePathFromJavaFolder].[nameOfYourSpringBootClass]</start-class>` ([->](https://stackoverflow.com/questions/23217002/how-do-i-tell-spring-boot-which-main-class-to-use-for-the-executable-jar#23217203))
 
-#### My Application is still not runing! It seems to be another `BeanDefinitionStoreException` :(
+#### My Application is still not running! It seems to be another `BeanDefinitionStoreException` :(
 
 Have a look in this beautiful [article](http://www.baeldung.com/spring-beandefinitionstoreexception)!
 
