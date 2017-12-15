@@ -53,10 +53,22 @@ java.lang.ExceptionInInitializerError
 n-jar-plugin:2.6:jar failed: An API incompatibility was encountered while executing org.apache.maven.plugins:maven-jar-plugin:2.6:jar: java.lang.ExceptionInInitializerError: null
 ````
 
-Try following (if you resolve the bug after a step, don't continue) - **in Windows**
+~~Try following (if you resolve the bug after a step, don't continue) - **in Windows**~~
 
 1. Prove your environment variables (`M2_HOME`, `MAVEN_HOME`)
 1. delete the folder `_[USER\_HOME]_\.m2\repository` and try it again
-1. deinstall Java 9, install Java 8 (take care of the `JAVA_HOME` variable - you need the _jdk_)
-1. reset your OS to a state before you installed Maven and [install Maven again](./mvn#installing-maven-on-windows) (there is no uninstall in Maven)
-1. give up - try your luck with the IDE packager like the _Artifacts_ (you can find it in IntelliJ in Project Structure)
+1. ~~deinstall Java 9, install Java 8 (take care of the `JAVA_HOME` variable - you need the _jdk_)~~
+1. ~~reset your OS to a state before you installed Maven and [install Maven again](./mvn#installing-maven-on-windows) (there is no uninstall in Maven)~~
+1. ~~give up - try your luck with the IDE packager like the _Artifacts_ (you can find it in IntelliJ in Project Structure)~~
+
+Analyse the broken broken plugin and enforce maven to use the latest (are an other) version by adding in the pom.xml (`plugins`):
+
+````xml
+<plugin>
+  <groupId>org.apache.maven.plugins</groupId>
+  <!-- In the example case it was the maven-jar-plugin, but have a individually close look to your WARNING/ ERROR message -->
+  <artifactId>maven-jar-plugin</artifactId>
+  <!-- Google is your friend -->
+  <version>3.0.2</version>
+</plugin>
+````
