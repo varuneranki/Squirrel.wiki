@@ -33,7 +33,46 @@ No, not really, especially if you have IntelliJ. The Spring Tool Suite is based 
 
 ### Troubleshooting Spring
 
-No problems were known...
+#### `org.springframework.beans.factory.BeanDefinitionStoreException: Failed to read candidate component class: URL[...`: My Application is not runing!
+
+You see, all starts with `** WARNING ** : Your ApplicationContext is unlikely to start due to a @ComponentScan of the default package.`
+
+First, here is a list of points, that **NOT** trigger that error:
+- in the `pom.xml` you use `<java.version>1.9</java.version>`
+  - that's only an issue, if you [use](https://stackoverflow.com/questions/22771826/beandefinitionstoreexception-failed-to-read-candidate-component-class) an old version of SPRING. [Spring Version >=5](https://projects.spring.io/spring-framework/) (org.springframework.boot >= 1.5.9.RELEASE) supports Java 9
+  - maybe you must add this to your `pom.xml`:
+
+````xml
+<dependency>
+  <groupId>org.springframework</groupId>
+  <artifactId>spring-framework-bom</artifactId>
+   <!-- Now the current version of SPRING, in Dec 2017 it was: -->
+  <version>5.0.2.RELEASE</version>
+  <type>pom</type>
+  <scope>compile</scope>
+</dependency>
+````
+
+- your list of dependencies is incomplete (you have only the dependencies from the [tutorial](https://spring.io/guides/gs/rest-service/))
+  - it's sufficient! If you use the Spring-Boot, you have not to list all the components from SPRING (so, this [advise}(http://crunchify.com/how-to-import-all-spring-mvc-dependencies-to-your-maven-project/) leads to another direction)
+  - but Michael said, that Maven put only the dependencies for Spring into the jar and suggest to bring maven to pack the whole spring content into the jar (define more dependencies and unicorn stuff) - a big jar file
+    - this is wrong
+- you don't use the `mvnw.cmd` (with the jar wrapper) from the [tutorial](https://spring.io/guides/gs/rest-service/)
+  - fine! This batch script is completely unnecessary and doesn't work if you not edit to `set MAVEN_CMD_LINE_ARGS=clean package`. The command `mvn clean package` is sufficient!
+- you have no `WEB-INF/mvc-servlet.xml`
+  - that's more intersting, but not the reason for the bug. Read futher information abiut this hint [here](http://www.baeldung.com/spring-beandefinitionstoreexception).
+
+**And here is the true reason**:
+
+You have the `main`-Point (_Application.java_: @SpringBootApplication) in the default folder `src\main\java`. That is a problem! Your Starting point must at least in 1 subpackage!
+
+1. Right-click to the java-Folder->New->Package (e.g. com.example)
+1. write here your Application.java ([->](https://stackoverflow.com/questions/28211049/spring-boot-gs-componentscan-and-classnotfoundexception-for-connectionfactory#28218315))
+1. now you must say maven, where the starting point is. For that, ass in the `pom.xml` in `properties` `<start-class>[packagePathFromJavaFolder].[nameOfYourSpringBootClass]</start-class>` ([->](https://stackoverflow.com/questions/23217002/how-do-i-tell-spring-boot-which-main-class-to-use-for-the-executable-jar#23217203))
+
+#### My Application is still not runing! It seems to be another `BeanDefinitionStoreException` :(
+
+Have a look in this beautiful [article](http://www.baeldung.com/spring-beandefinitionstoreexception)!
 
 ***
 
