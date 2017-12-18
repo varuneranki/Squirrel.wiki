@@ -27,6 +27,3 @@ TDB is a component of Jena for RDF storage and query. TDB can be used as a high-
 ### Apache Jena Fuseki:
 
 Apache Jena Fuseki is a SPARQL server. It can run as an operating system service, as a Java web application (WAR file), and as a standalone server. It provides security (using Apache Shiro) and has a "user interface" for server monitoring and administration.
-
-See the specific example of a triple-Store-DB: [JENA](./JEN A)
-
