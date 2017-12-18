@@ -6,6 +6,16 @@ An ontology (in information science) compartmentalizes the variables needed for 
 
 More details: https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html
 
+Why Ontology?
+
+Some of the reasons are:
+�         To share common understanding of the structure of information among people or software agents
+�         To enable reuse of domain knowledge
+�         To make domain assumptions explicit
+�         To separate domain knowledge from the operational knowledge
+�         To analyze domain knowledge
+
+
 RDF Schema (RDFS):
 
 It is extending RDF vocabulary to allow describing taxonomies of classes and properties. It also extends definitions for some of the elements of RDF, for example it sets the domain and range of properties and relates the RDF classes and properties into taxonomies using the RDFS vocabulary.
