@@ -18,7 +18,7 @@ When you start JENA container; The data set of triples being loaded needs to be 
 1.In the IDE you can change the volume binding location to a particular location in host computer where the Dataset 
   file will be saved in the mentioned specified location and will be reloaded when the container is started.
 
-##Components
+## Components
 
 ### TDB
 
