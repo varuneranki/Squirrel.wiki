@@ -19,7 +19,7 @@ In general, for us (Windows user), Docker creates a Virtual machine with Linux-O
 1. build the working java executable file for the main Container: `mvn clean package shade:shade -U -DskipTests -Dmaven.javadoc.skip=true`
 1. Create the main image: `docker build -t squirrel.`
 1. Execute SQUIRREL with deployment/docker-compose-simulation-scenario1.yml with the help of our SQUIRREL image: `docker-compose -f docker-compose-simulation-scenario1.yml up`
-1. (only in Windows): you will ask to share (file access), accept it. Docker will create some formulas, where you must type in your username and Windows login password. Do it! **One-Time-task**
+1. _(only in Windows)_: you will ask to share (file access), accept it. Docker will create some formulas, where you must type in your username and Windows login password. Do it (**only one time in the whole Windows life is sufficient**)
 1. wait
 1. after that, you can execute: `docker-compose -f deployment/docker-compose-simulation-scenario1.yml down`
 1. (Quit Docker)
