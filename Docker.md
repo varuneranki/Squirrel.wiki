@@ -19,10 +19,10 @@ In general, for us (Windows user), Docker creates a Virtual machine with Linux-O
 1. Create the main image: `docker build -t squirrel.`
 1. Compile your code (IntelliJ - build)
 1. build the working java executable file for the main Container: `mvn clean package shade:shade -U -DskipTests -Dmaven.javadoc.skip=true`
-1. Execute SQUIRREL with docker-compose-simulation-scenario1.yml with the help of our SQUIRREL image: `docker-compose -f docker-compose-simulation-scenario1.yml up`
+1. Execute SQUIRREL with deployment/docker-compose-simulation-scenario1.yml with the help of our SQUIRREL image: `docker-compose -f docker-compose-simulation-scenario1.yml up`
 1. (only in Windows): you will ask to share (file access), accept it. Docker will create some formulas, where you must type in your username and Windows login password. Do it!
 1. wait
-1. after that, you can execute: `docker-compose -f docker-compose-simulation-scenario1.yml down`
+1. after that, you can execute: `docker-compose -f deployment/docker-compose-simulation-scenario1.yml down`
 1. (Quit Docker)
 
 With `docker ps -a`, you can see all your containers _(specific instances/ VMs)_. So, you can check if for example "docker-compose-simulation-scenario1.yml" creates all necessary containers.
