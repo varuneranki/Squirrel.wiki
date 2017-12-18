@@ -9,11 +9,11 @@ More details: https://protege.stanford.edu/publications/ontology_development/ont
 Why Ontology?
 
 Some of the reasons are:
-�         To share common understanding of the structure of information among people or software agents
-�         To enable reuse of domain knowledge
-�         To make domain assumptions explicit
-�         To separate domain knowledge from the operational knowledge
-�         To analyze domain knowledge
+1.        To share common understanding of the structure of information among people or software agents
+2.         To enable reuse of domain knowledge
+3.         To make domain assumptions explicit
+4.         To separate domain knowledge from the operational knowledge
+5.         To analyze domain knowledge
 
 
 RDF Schema (RDFS):
