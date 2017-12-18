@@ -4,3 +4,5 @@ A triplestore or RDF store is a purpose-built database for the storage and retri
 
 ![](https://ontotext.com/wp-content/uploads/2016/06/triple.jpg)
 
+See a specific example of a triple-Store-DB: [JENA](./JENA)
+
