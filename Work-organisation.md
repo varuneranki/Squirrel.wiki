@@ -24,9 +24,32 @@
 - 5h _Fully non-binding_
   - to control our time investment, use the [Timesheet](https://drive.google.com/open?id=1tLv5yye0CVt1S2Gsgx81vQ4mRhqxVI2o)
     - if you work **(except our Monday meetings)**, write down your starting and end time and the hours of breaks in decimal (0,75h=45min)
-    - upload your timesheet for every months in the beginning of the following months in your Orga-folder in Google Drive
+    - upload your timesheet for every month at the beginning of the following months in your Orga-folder in Google Drive
     - **_be honest_**: we'll notice that, if you submit a working timeslot, in that you slept/ played on Facebook/ ect. ;)
 - ~~0h Home office with time slot binding~~
+
+### Holidays
+
+We'll work during the lecture-free time, too, but you can take holidays. You've **4 weeks per semester**. You can take only a natural number of weeks for holiday and only in the lecture-free time/ Christmas holidays! In your holiday weeks, there are following "rules":
+
+- you have not to visit our Monday Subgroup meeting, iff there are no strong dependencies to your work/ knowledge (means: if only **you** knows a solution, but you didn't share the information (e.g. in the Git-/Wiki), then it's bad)
+- you have not to work for the PG (so no _Fully non-binding_-working-hours)
+- in your [Timesheet](https://drive.google.com/open?id=1tLv5yye0CVt1S2Gsgx81vQ4mRhqxVI2o), please write a `U` for each day in the holiday week except Saturday/ Sunday in the second column
+
+#### Current Holiday status
+
+##### WS 17/18
+
+- Philip (3): KW52
+- Meher (4)
+- Matthias (3): KW52
+- Philipp (4)
+- Varun (4)
+- Waleed (4)
+
+##### SS 18
+
+_not started until yet_
 
 ## Subsubgroups in our Subgroup
 
