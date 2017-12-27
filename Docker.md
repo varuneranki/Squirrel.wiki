@@ -16,6 +16,7 @@ In general, for us (Windows user), Docker creates a Virtual machine with Linux-O
 
 1. Start Docker (this takes some minutes)
 1. Go into our SQUIRREL project (see the Dockerfile)
+1. if you're working in the Web branch, take care of the related projects, see this [Makefile](https://github.com/phhei/Squirrel-Webservice/blob/master/Makefile)!
 1. build the working java executable file for the main Container: `mvn clean package shade:shade -U -DskipTests -Dmaven.javadoc.skip=true`
 1. Create the main image: `docker build -t squirrel .`
 1. Execute SQUIRREL with deployment/docker-compose-simulation-scenario1.yml with the help of our SQUIRREL image: `docker-compose -f docker-compose-simulation-scenario1.yml up`
