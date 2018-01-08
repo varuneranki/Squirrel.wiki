@@ -62,3 +62,9 @@ Error-message:
 /entrypoint.sh: line 1: function wait_for_it()`
 
 Solution: Change the line seperator to windows. [In Intellij in the bottem-right corner switch to LF- Windows]
+
+#### Problem with the intellij terminal 
+
+follow the issue at https://youtrack.jetbrains.com/issue/IDEA-181817
+
+Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to docker-compose down you can use intellij terminal)
