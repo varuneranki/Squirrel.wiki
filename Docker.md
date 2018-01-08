@@ -59,6 +59,6 @@ Maybe you're in debugging mood and you started already your yml and want to star
 
 Error-message:
 `/entrypoint.sh: line 1: syntax error near unexpected token $'\r''
-/entrypoint.sh: line 1: `function wait_for_it()
+/entrypoint.sh: line 1: function wait_for_it()`
 
 Solution: Change the line seperator to windows. [In Intellij in the bottem-right corner switch to LF- Windows]
