@@ -55,7 +55,7 @@ Maybe you're in debugging mood and you started already your yml and want to star
 - Stop them: `docker container stop frontier rabbit squirrelsubgroupnew_rethinkdb_1 worker1 web NodeA NodeB NodeC`
 - and remove: `docker container rm frontier rabbit squirrelsubgroupnew_rethinkdb_1 worker1 web NodeA NodeB NodeC`
 
-#### Problem with the file 
+#### Problem with the file `entrypoint.sh`
 
 Error-message:
 `/entrypoint.sh: line 1: syntax error near unexpected token $'\r''
