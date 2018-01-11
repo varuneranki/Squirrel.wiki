@@ -66,13 +66,40 @@ This extension of the {@link UriQueue} interface defines additional methods enab
 
 ### Rabbit
 
-The BUS
+![RabbitMQ logo](http://www.rabbitmq.com/img/RabbitMQ-logo.svg)
 
-e.g.
+Rabbit is a communication [container](../Docker), that reminds on the internet. With the rabbitMQ, you can send and receive **Java objects** or JSON objects. The principle behind is the producer-consumer-principle in combination with queues. There can be different queues, each queue is like an own separate sub-container.
 
-- ``RabbitMQHelper``: A simple helper class that manages the translation from Java objects into JSON byte arrays and back.
+- Producer: class-object/ container, that's produce data. It adds the data a certain queue as byte streams.
+- Consumer: class-object/ container, that's consumes data. It observes a certain queue and whenever there is something in it, it gets and removed it from the front of the queue to the end, byte stream by byte stream
 
-#### msgs
+To get an idea how to use the rabiitMQ, read this [toturial](http://www.rabbitmq.com/tutorials/tutorial-one-java.html). Notice, that there is already a rabbitMQ-container:
+
+````java
+//Build rabbit queue to the web (producer)
+ConnectionFactory factory = new ConnectionFactory();
+factory.setHost("rabbit");
+factory.setUsername("guest");
+factory.setPassword("guest");
+Connection connection = factory.newConnection();
+webqueuechannel = connection.createChannel();
+webqueuechannel.queueDeclare(WEB_QUEUE_NAME, false, false, false, null);
+````
+
+If you want to have a closer look at the queues while there is a `docker compose` running, just visit this [link](http://localhost:15672/). Password and Username is `guest`.
+
+#### Rabbit in SQUIRREL
+
+The rabbit is used for following communications:
+
+- Frontier --> Web-Service
+- Frontier --> Worker
+
+Further classes:
+
+- ~~``RabbitMQHelper``: A simple helper class that manages the translation from Java objects into JSON byte arrays and back.~~ _Now [serialized](http://openbook.rheinwerk-verlag.de/javainsel9/javainsel_17_010.htm#mj4cfaf8e1986ce009185bb267467eb491) Java objects are sent instead of JSON, but it's still a byte array_
+
+##### msgs
 
 Contains UriSet, UriSetRequest and CrawlingResult
 
