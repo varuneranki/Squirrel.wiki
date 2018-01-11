@@ -1,6 +1,6 @@
 # SQUIRREL
 
-![SQUIRREL updated (20.11.2017)](https://philippheinisch.de/img/PG/squirrel_components_updated.pdf) is our link-data-crawler. We should develop him.
+[SQUIRREL updated (20.11.2017)](https://philippheinisch.de/img/PG/squirrel_components_updated.pdf) is our link-data-crawler. We should develop him.
 
 ***
 
