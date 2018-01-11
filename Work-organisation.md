@@ -44,7 +44,7 @@ We'll work during the lecture-free time, too, but you can take holidays. You've 
 - Meher (4)
 - Matthias (3): KW52
 - Philipp (4)
-- Varun (3): KW52
+- Varun (4)
 - Waleed (4)
 
 ##### SS 18
