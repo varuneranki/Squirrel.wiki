@@ -63,8 +63,14 @@ Error-message:
 
 Solution: Change the line seperator to windows. [In Intellij in the bottem-right corner switch to LF- Windows]
 
-#### Problem with the intellij terminal 
+#### DTraceback (most recent call last)- error: failure in `compose\cli\main.py`?
 
-follow the issue at https://youtrack.jetbrains.com/issue/IDEA-181817
+````sh
+DTraceback (most recent call last)
+File "docker-compose", line 6, in <module>
+File "compose\cli\main.py", line 68, in main
+````
 
-Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to docker-compose down you can use intellij terminal)
+The problem is the IntelliJ terminal in some versions of IntelliJ!. You can follow the issue at https://youtrack.jetbrains.com/issue/IDEA-181817
+
+Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to docker-compose down you can use IntelliJ terminal)
