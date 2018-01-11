@@ -55,7 +55,7 @@ Maybe you're in debugging mood and you started already your yml and want to star
 - Stop them: `docker container stop frontier rabbit squirrelsubgroupnew_rethinkdb_1 worker1 web NodeA NodeB NodeC`
 - and remove: `docker container rm frontier rabbit squirrelsubgroupnew_rethinkdb_1 worker1 web NodeA NodeB NodeC`
 
-#### Problem with the file `entrypoint.sh`
+#### Problem with the file `entrypoint.sh` while `docker-compose`
 
 Error-message:
 `/entrypoint.sh: line 1: syntax error near unexpected token $'\r''
@@ -63,7 +63,7 @@ Error-message:
 
 Solution: Change the line seperator to windows. [In Intellij in the bottem-right corner switch to LF- Windows]
 
-#### DTraceback (most recent call last)- error: failure in `compose\cli\main.py`?
+#### DTraceback (most recent call last)- error: failure in `compose\cli\main.py`? (`docker-compose`)
 
 ````sh
 DTraceback (most recent call last)
