@@ -10,7 +10,6 @@ JENA is a [Triple-store-DB](./Triple-Store-DB), using [RDF](./RDF)
 
 Follow documentation https://hub.docker.com/r/stain/jena-fuseki/ if needed
 
-
 NOTE: PLEASE USE TERMINAL IN IntelliJ (you can see the log and env variables as well and can edit if needed)
 
 Pull JENA FUSEKI docker image : docker pull stain/jena-fuseki
