@@ -18,7 +18,15 @@ Execute the command (for those with ssd)
 docker run -d --name fuseki -p 3030:3030 -v /ssd/data/fuseki:/fuseki -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xmx2g -it stain/jena-fuseki 
 
 Execute the command** (for those with hard-drive) #expect waleed to try this and tell the results
-docker run -d --name fuseki -p 3030:3030 -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xmx2g --volumes-from fuseki-data stain/jena-fuseki
+docker run -d --name fuseki -p 3030:3030 -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xmx2g --volumes-from fuseki-data stain/jena-fuseki.
+
+![](https://lh6.googleusercontent.com/sUCctrM70GWOSsK6b9Ls-ysNoKLwaictfYvdRUQnxkArUETUQADPxcj-rZ8-TJNEwQLbMcae3-pg4HbZCW_dI1ZE7-fWz2rnQAt7r1nplsEkqHFraFeLx5jbAcnKHw-JoeV7DnlO)
+
+-d --name fuseki 		container name is assigned to fuseki
+3030:3030 			container port is at 3030:host port is at 3030
+-v /ssd/data/fuseki:/fuseki 	for faster access to fuseki ssd is allocated 
+-e ADMIN_PASSWORD=pw123 	default password is set to “pw123”
+-e JVM_ARGS=-Xmx2g 		JVM_ARGS will assign 1200 MiB for the heap
 
 
 https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing
