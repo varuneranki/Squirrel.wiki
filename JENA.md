@@ -8,6 +8,20 @@ JENA is a [Triple-store-DB](./Triple-Store-DB), using [RDF](./RDF)
 
 ### Use that DB with Docker and IntelliJ
 
+Follow documentation https://hub.docker.com/r/stain/jena-fuseki/ if needed
+
+
+NOTE: PLEASE USE TERMINAL IN IntelliJ (you can see the log and env variables as well and can edit if needed)
+
+Pull JENA FUSEKI docker image : docker pull stain/jena-fuseki
+
+Execute the command (for those with ssd)
+docker run -d --name fuseki -p 3030:3030 -v /ssd/data/fuseki:/fuseki -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xmx2g -it stain/jena-fuseki 
+
+Execute the command** (for those with hard-drive) #expect waleed to try this and tell the results
+docker run -d --name fuseki -p 3030:3030 -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xmx2g --volumes-from fuseki-data stain/jena-fuseki
+
+
 https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing
 
 #### Issue of lost data after restart (Volume Binding)
