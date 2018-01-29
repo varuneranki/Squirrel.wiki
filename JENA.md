@@ -39,14 +39,14 @@ URL to be used for accessing JENA : http://localhost:3030/index.html.
 
 ![](https://lh6.googleusercontent.com/YlQQxREUz7CuX2ZMx6SsO8XZHrM9C0z_SBzwWDRcQj6tZ36KfB0xW0zIO5oLuo4IweOgyTMHPHAGnFyWYF21PcORrvDXX0DYTZt15lbo1zZsuYrqWUNdlK4U2L21B2TqWkGPs59B)
 
-To stop the container
-docker stop fuseki
+To stop the container:
+`docker stop fuseki`
 
-To remove the container
-docker rm fuseki
+To remove the container:
+`docker rm fuseki`
 
 
-https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing
+[~~creation and integration for apache jena fuseki~~](https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing)
 
 #### Issue of lost data after restart (Volume Binding)
 
