@@ -31,7 +31,7 @@ docker run -d --name fuseki -p 3030:3030 -e ADMIN_PASSWORD=pw123 -e JVM_ARGS=-Xm
 
 -e JVM_ARGS=-Xmx2g 		JVM_ARGS will assign 1200 MiB for the heap
 
-### # Use in Browser: 
+#### Use in Browser: 
 
 URL to be used for accessing JENA : http://localhost:3030/index.html.
 
