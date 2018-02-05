@@ -28,6 +28,10 @@
     - **_be honest_**: we'll notice that, if you submit a working timeslot, in that you slept/ played on Facebook/ ect. ;)
 - ~~0h Home office with time slot binding~~
 
+### Timesheets
+
+Fill it out. Do not change the original file from Google Drive, create a local copy. If you work 2 times a day, the work begin ist he starting time of the first working part und the work end is the ending time oft he second working part. The Break decimal is the difference between the starting time working part 2 and the ending time working part 1
+
 ### Holidays
 
 We'll work during the lecture-free time, too, but you can take holidays. You've **4 weeks per semester**. You can take only a natural number of weeks for holiday and only in the lecture-free time/ Christmas holidays! In your holiday weeks, there are following "rules":
