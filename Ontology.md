@@ -45,3 +45,6 @@ Web Ontology Language OWL:
 OWL can be only syntactic extension of RDF/RDFS note that RDFS is both syntactic and semantic extension of RDF.
 
 OWL Example with RDF graph : https://www.obitko.com/tutorials/ontologies-semantic-web/owl-example-with-rdf-graph.html
+
+
+RULES FOR PROVENANCE ONTOLOGY: http://swib.org/swib13/slides/eckert_swib13_118.pdf
