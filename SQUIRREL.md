@@ -154,13 +154,13 @@ _pending..._
 
 The key is RDF!
 
-
-***
 Triple store = RDF store = linked data store
 
-- TODO: define the Metadata, e.g. upb.com/gr has been crawled on 16.10.2017 17:06.
-  - [Cublin Core Metadata Initiative Terms (or just DCTerms)](www.dublincore.org/documents/dcmi-terms/) gives a lot of general properties that could be used to store meta data about crawled resources. I am not sure whether one of them is useful but you might want to have a look.
-  - [XSD](www.w3.org/2001/XMLSchema#) is used for expressing literals, e.g., date/time values, e.g: `"42"^^xsd:integer`
-***
+##### Metadata for crawled URIs
 
-**USE** Triple-Store, not implement it new… and the choice of the Triple-Store-DB is: [Virtuoso](http://docs.openlinksw.com/virtuoso/rdfandsparql.html)
+Information about the information :-)
+e.g. upb.com/gr has been crawled on 16.10.2017 17:06.
+
+You can find it [here](https://247factchecking.slack.com/files/U7SQ7P0GN/F974DPEJD/provenance_crawling_activity.pdf).
+
+**USE** Triple-Store, not implement it new… and the choice of the Triple-Store-DB is: [JENA](https://jena.apache.org/)
