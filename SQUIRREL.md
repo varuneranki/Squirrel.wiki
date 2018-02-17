@@ -161,6 +161,6 @@ Triple store = RDF store = linked data store
 Information about the information :-)
 e.g. upb.com/gr has been crawled on 16.10.2017 17:06.
 
-You can find it [here](https://247factchecking.slack.com/files/U7SQ7P0GN/F974DPEJD/provenance_crawling_activity.pdf).
+You can find it [here](https://slack-files.com/T7EM27RFA-F974DPEJD-7ac7137bdb).
 
 **USE** Triple-Store, not implement it new… and the choice of the Triple-Store-DB is: [JENA](https://jena.apache.org/)
