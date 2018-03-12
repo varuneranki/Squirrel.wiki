@@ -72,4 +72,4 @@ Analyse the broken broken plugin and enforce maven to use the latest (are an oth
   <version>3.0.2</version>
 </plugin>
 ````
-##### Dependencies which cannot be solved with mvn local repository
+## Dependencies which cannot be solved with mvn local repository
