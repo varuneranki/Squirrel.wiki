@@ -44,3 +44,6 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
   - [our old Resporitory](https://github.com/phhei/Subgroup-SQUIRREL)
   - [our not actual Respository](https://github.com/ph1l1pF/Squirrel_Subgroup_Final)
   - [our now actual Resporitory](https://github.com/varunmaitreya/Squirrel)
+  - external respositories from us
+    - [Resp. to the Squirrel-Webservice](https://github.com/phhei/Squirrel-Webservice)
+    - [Resp. to the SquirrelWebObject](https://github.com/phhei/SquirrelWebObject)
