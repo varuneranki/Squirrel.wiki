@@ -2,6 +2,8 @@
 
 If you want to define your own predicates, use https://w3id.org/
 
+https://github.com/varunmaitreya/squirrelontology.github.io 
+
 # Spefic Metadata-Models
 ## Crawling Activity Successful :
 
