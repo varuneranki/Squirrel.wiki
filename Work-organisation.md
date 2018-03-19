@@ -44,12 +44,12 @@ We'll work during the lecture-free time, too, but you can take holidays. You've 
 
 ##### WS 17/18
 
-- Philip (3): KW52
-- Meher (4)
-- Matthias (3): KW52
-- Philipp (4)
-- Varun (4)
-- Waleed (4)
+- Philip (0): KW52, KW07-09
+- Meher (0): KW08-KW11
+- Matthias (0): KW52, KW07-09
+- Philipp (0): KW07-10
+- Varun (0): KW11-14
+- Waleed (0): KW08, KW13-14
 
 ##### SS 18
 
@@ -63,9 +63,14 @@ We decided to work in parallel in the requirements.
 
 ### Subsubgroups finished
 
+- Frontier-Milestone
+  - daed-worker-alive-problem
+- Implement the triple-store-sink
+
 ### Subsubgroups in progress
 
 - Frontier-Milestone
-  - GUI: Waleed, Philipp
-  - dead-Worker-problem: Philip
-- Implement triple-store-sink: Varun, Meher, Matthias
+  - GUI: Waleed, ~Philipp~
+- Provenance: *Meher*, Philip& Matthias
+- Deduplication: Philip& Matthias
+- Visualization of Crawled Graph: Philipp
