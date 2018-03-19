@@ -53,14 +53,14 @@ We'll work during the lecture-free time, too, but you can take holidays. You've 
 
 ##### SS 18
 
+_not started until yet_
+
 - Philip (4)
 - Meher (4)
 - Matthias (4)
 - Philipp (4)
 - Varun (4)
 - Waleed (4)
-
-_not started until yet_
 
 ## Subsubgroups in our Subgroup
 
