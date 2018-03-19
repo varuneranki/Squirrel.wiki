@@ -46,5 +46,3 @@ RDF Schema
 # Detailed information
 
 Look to the internet, e.g. [w3](https://www.w3.org/2001/sw/wiki/RDF). Or attend " L.079.05709 Foundations of Knowledge Graphs (in English)"
-
-If you want to define your own predicates, use https://w3id.org/
