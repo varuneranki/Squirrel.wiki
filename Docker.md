@@ -8,6 +8,8 @@ You can read the [Wikipedia entry](https://de.wikipedia.org/wiki/Docker_(Softwar
 
 In general, for us (Windows user), Docker creates a Virtual machine with Linux-OS and with that Docker simulates different Containers (VM). So, in the end, you'll have a bunch of running computers on your computer, that communicate with each other. And why we need that? Well, students are not rich and we've not lots of computers - but e.g. Google (and his crawlers components run on different machines). And if you think about our test examples, where we create different endpoints... so, it's obvious that we need lots of computers... and that we can do with virtual machines. Docker meets our requirements in a good way because here you can create easily VMs (containers) from images [we do it often] and it's no problem to have several VMs running on one single Lap-Top. With Hyper-V alone mostly you'll get trouble if you want to start a second VM!
 
+You can configure the execution of specific Docker containers cia the [yml-file](https://docs.docker.com/compose/compose-file/compose-file-v2/).
+
 ### Communication
 
 ~~In SQUIRREL, all messages between the container should go over the **rabbit**.~~ The rabbit is only a message queue withe Java serialization. You can imagine that like the post service DHL: you put a Java class into a package, the rabbit carries the package to the endpoint and in the end, the receiver has the same Java object. Other ways to communicate is via HTTP (if you want to access with a Browser, you need a [port](./Docker#build-a-container-vm-from-image)) or some other API. Note, that Docker puts all container if you don't define a network on your own, in the same network. You can access the container in the network by calling them by name!
