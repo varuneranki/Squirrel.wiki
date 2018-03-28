@@ -10,7 +10,7 @@ In general, for us (Windows user), Docker creates a Virtual machine with Linux-O
 
 ### Communication
 
-~~In SQUIRREL, all messages between the container should go over the **rabbit**.~~ The rabbit is only a message queue withe Java serialization. You can imagine that like the post service DHL: you put a Java class into a package, the rabbit carries the package to the endpoint and in the end, the receiver has the same Java object. Other ways to communicate is via HTTP (if you want to access with a Browser, you need a [port](https://github.com/ph1l1pF/Squirrel_Subgroup_Final/wiki/Docker#build-a-container-vm-from-image)) or some other API. Note, that Docker puts all container if you don't define a network on your own, in the same network. You can access the container in the network by calling them by name!
+~~In SQUIRREL, all messages between the container should go over the **rabbit**.~~ The rabbit is only a message queue withe Java serialization. You can imagine that like the post service DHL: you put a Java class into a package, the rabbit carries the package to the endpoint and in the end, the receiver has the same Java object. Other ways to communicate is via HTTP (if you want to access with a Browser, you need a [port](./Docker#build-a-container-vm-from-image)) or some other API. Note, that Docker puts all container if you don't define a network on your own, in the same network. You can access the container in the network by calling them by name!
 
 ## How to: SQUIRREL, IntelliJ and Docker
 
