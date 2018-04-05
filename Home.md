@@ -55,6 +55,7 @@ Image, you have your current feature branch `F` (that was forked from the main b
 1. In IntelliJ, switch your workspace/ checkout to `F`
 1. `Commit Directory` incl. *PUSH* in `F`
 1. pull `A` into `F` and resolve * MERGE*-conflicts ![looks like this in IntelliJ](http://www.philippheinisch.de/img/PG/git_pull.jpg)
+1. check, wheater all is still compiling/ working
 1. `Commit Directory` incl. *PUSH* in `F`
 1. In IntelliJ, switch your workspace/ checkout to `A`
 1. pull `F` into `A`
