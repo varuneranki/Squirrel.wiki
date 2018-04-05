@@ -50,7 +50,7 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
 
 ### How to GIT-it?
 
-Image, you have your current feature branch `F` (that was forked from the main branch `A` [long ago]) and the main branch `A` and you want to push your changes from the feature branch into the main branch `A`:
+Assume, you have your current feature branch `F` (that was forked from the main branch `A` [long ago]) and the main branch `A` and you want to push your changes from the feature branch into the main branch `A`:
 
 1. In IntelliJ, switch your workspace/ checkout to `F`
 1. `Commit Directory` incl. *PUSH* in `F`
