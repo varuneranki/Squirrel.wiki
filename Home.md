@@ -54,7 +54,7 @@ Assume, you have your current feature branch `F` (that was forked from the main 
 
 1. In IntelliJ, switch your workspace/ checkout to `F`
 1. `Commit Directory` incl. *PUSH* in `F`
-1. pull `A` into `F` and resolve * MERGE*-conflicts ![looks like this in IntelliJ](http://www.philippheinisch.de/img/PG/git_pull.jpg)
+1. pull `A` into `F` and resolve * MERGE*-conflicts ![looks like this in IntelliJ](http://www.philippheinisch.de/img/PG/git_pull.jpg) **ATTENTION**: there is a bug in IntelliJ 2017.3.5: if you check the checkbox _No commit_, it commits, if you leave it unchecked, it doesn't commit
 1. check, wheater all is still compiling/ working
 1. `Commit Directory` incl. *PUSH* in `F`
 1. In IntelliJ, switch your workspace/ checkout to `A`
