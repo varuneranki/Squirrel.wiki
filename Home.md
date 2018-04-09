@@ -26,7 +26,6 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
   - in Slack
 - Matthias​ ​Dürksen
   - E-Mail: mattdk@mail.upb.de
-  - Tel: 01639020847
   - in Slack
 - _Michael ​ ​Röder_ (Mentor)
   - E-Mail: michael.roeder@uni-paderborn.de
