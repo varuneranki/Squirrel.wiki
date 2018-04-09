@@ -63,7 +63,9 @@ Error-message:
 `/entrypoint.sh: line 1: syntax error near unexpected token $'\r''
 /entrypoint.sh: line 1: function wait_for_it()`
 
-Solution: Change the line seperator to windows. [In Intellij in the bottem-right corner switch to LF- Windows]
+Solution: Change the line separator to windows [In Intellij in the bottom-right corner switch to LF- Windows] in the .sh-files.
+
+If it doesn't help and if you execute the docker commands in the internal IntelliJ console, switch to the Windows-cmd-console.
 
 #### DTraceback (most recent call last)- error: failure in `compose\cli\main.py`? (`docker-compose`)
 
