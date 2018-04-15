@@ -7,8 +7,8 @@ https://github.com/varunmaitreya/squirrelontology.github.io
 # Spefic Metadata-Models
 ## Crawling Activity Successful :
 
-https://github.com/varunmaitreya/Squirrel/blob/92ee6c067216b38ea4c3a3354e4508cf6c6749ad/Provenance%20Crawling_Activity.pdf
-![](https://raw.githubusercontent.com/varunmaitreya/Squirrel/f34a3d9292f009fb62cf12c8f4ab01b5433f1f95/Provenance%20Crawling_Activity-1.jpg)
+https://github.com/varunmaitreya/Squirrel/blob/1be5deb3b2db41368c1e956b2da7d76179703983/Provenance%20Crawling_Activity_successful.pdf
+(https://raw.githubusercontent.com/varunmaitreya/Squirrel/f34a3d9292f009fb62cf12c8f4ab01b5433f1f95/Provenance%20Crawling_Activity-1.jpg)
 
 ## Crawling Activity Unsuccessful :
 
