@@ -27,6 +27,12 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
 - Matthias​ ​Dürksen
   - E-Mail: mattdk@mail.upb.de
   - in Slack
+- Abhishek hassan Chandrashekar
+  - E-Mail: abhishekhc1993@gmail.com
+  - in Slack
+- Ajay Subramanya Kudli Prasanna Kumar
+  - E-Mail: ajay@campus.uni-paderborn.de
+  - in Slack
 - _Michael ​ ​Röder_ (Mentor)
   - E-Mail: michael.roeder@uni-paderborn.de
   - Tel: ???
