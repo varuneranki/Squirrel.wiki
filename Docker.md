@@ -67,7 +67,7 @@ Solution: Change the line separator to windows [In Intellij in the bottom-right 
 
 If it doesn't help and if you execute the docker commands in the internal IntelliJ console, switch to the Windows-cmd-console.
 #### Another Problem with the file `entrypoint.sh` while `docker-compose` --> containers exit with code 2
-https://247factchecking.slack.com/files/U7SQ7P0GN/FA9KY199N/capture.png
+![issue#2entrypoint.sh](https://s17.postimg.cc/lyemacf7z/issue2.png)
 Solution: In the highlighted space Intellij gives suggestions just add those 
 
 #### DTraceback (most recent call last)- error: failure in `compose\cli\main.py`? (`docker-compose`)
