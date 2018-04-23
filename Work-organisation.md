@@ -1,27 +1,27 @@
 # Work organisation
 
-1. we'll work during the lecture-free time
-2. because of that, we have to work 13h/ week
+1. ~~we'll work during the lecture-free time~~
+2. ~~because of that~~, we have to work 20h/ week
 
 ## Week-work-load-organisation
 
-`  13h`
+`  20h`
 
-`- 01h (PG meeting on Mondays)`
+~~`- 01h (PG meeting on Mondays)`~~
 
 `- 01h (Subgroup meeting (no programming, but talking (process)))`
 
-`- 0,5h (Organization/ preparing PG meeting on Mondays (progress presentation))` (remark: the main part of the progress report you must prepare maybe in the progress discussion on Monday in our group)
+`- 0,5h (Organization/ preparing PG meeting on Mondays (progress report))` _(remark: the main part of the progress report you must prepare maybe in the progress discussion on Monday in our group)_
 
 `=====`
 
-`  10,5h left`
+`  18,5h left`
 
-### Organisation of the remaining 10,5h
+### Organisation of the remaining 18,5h
 
-- we meet every Monday 9 am to 5 pm in O4
-  - including a lunch break, general PG meeting and so on => 5,5h _Work together meetings_
-- 5h _Fully non-binding_
+- we meet every Monday 9 am to 5 pm in ~~O4~~ J6
+  - including a lunch break, general PG meeting and so on => 6,5h _Work together meetings_
+- 12h _Fully non-binding_
   - to control our time investment, use the [Timesheet](https://drive.google.com/open?id=1tLv5yye0CVt1S2Gsgx81vQ4mRhqxVI2o)
     - if you work **(except our Monday meetings)**, write down your starting and end time and the hours of breaks in decimal (0,75h=45min)
     - upload your timesheet for every month at the beginning of the following months in your Orga-folder in Google Drive
@@ -30,7 +30,7 @@
 
 ### Timesheets
 
-Fill it out. **Do not change the original file from Google Drive**, create a local copy. If you work 2 times a day, the work begin ist he starting time of the first working part und the work end is the ending time oft he second working part. The Break decimal is the difference between the starting time working part 2 and the ending time working part 1
+Fill it out. **Do not change the original file from Google Drive**, create a local copy. If you work 2 times a day, the work begins ist he starting time of the first working part and the end of work is the ending time oft he second working part. The Break decimal is the difference between the starting time working part 2 and the ending time working part 1
 
 In addition, you must fill out the [progress report](https://goo.gl/nzP2hZ) of the research group every week until Monday 10 am.
 
@@ -55,12 +55,7 @@ We'll work during the lecture-free time, too, but you can take holidays. You've 
 
 ##### SS 18
 
-- Philip (4)
-- Meher (4)
-- Matthias (4)
-- Philipp (4)
-- Varun (4)
-- Waleed (4)
+Because we're not allowed to use the lecture free time, holidays are not aviable!
 
 ## Subsubgroups in our Subgroup
 
