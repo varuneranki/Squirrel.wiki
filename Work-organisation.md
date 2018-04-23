@@ -32,6 +32,8 @@
 
 Fill it out. **Do not change the original file from Google Drive**, create a local copy. If you work 2 times a day, the work begin ist he starting time of the first working part und the work end is the ending time oft he second working part. The Break decimal is the difference between the starting time working part 2 and the ending time working part 1
 
+In addition, you must fill out the [progress report](https://goo.gl/nzP2hZ) of the research group every week until Monday 10 am.
+
 ### Holidays
 
 We'll work during the lecture-free time, too, but you can take holidays. You've **4 weeks per semester**. You can take only a natural number of weeks for holiday and only in the lecture-free time/ Christmas holidays! In your holiday weeks, there are following "rules":
@@ -52,8 +54,6 @@ We'll work during the lecture-free time, too, but you can take holidays. You've 
 - Waleed (0): KW08, KW13-14
 
 ##### SS 18
-
-_not started until yet_
 
 - Philip (4)
 - Meher (4)
