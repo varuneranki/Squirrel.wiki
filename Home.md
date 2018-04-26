@@ -21,8 +21,6 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
   - Tel: +49 176 35766097
   - in Slack
 - Philip ​ Frerk
-  - E-Mail: pfrerk@mail.upb.de
-  - Tel: 017645945047
   - in Slack
 - Matthias​ ​Dürksen
   - E-Mail: mattdk@mail.upb.de
