@@ -32,7 +32,6 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
   - E-Mail: ajay@campus.uni-paderborn.de
   - in Slack
 - _Michael ​ ​Röder_ (Mentor)
-  - E-Mail: michael.roeder@uni-paderborn.de
   - Tel: ???
   - not in Slack
 
