@@ -91,4 +91,5 @@ Make sure that you have Linux containers in Docker if not switch it back from Wi
 Steps : 
 
 Right click on the Docker symbol in Taskbar and select the option switch to Linux containers. 
+
 ![](https://docs.docker.com/docker-for-windows/images/docker-menu-switch.png)
