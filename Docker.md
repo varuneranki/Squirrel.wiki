@@ -86,10 +86,12 @@ Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to doc
 
 #### Problem during creating the main image - error : no matching manifest for windows/amd64 in the manifest list entries
 
-Make sure that you have Linux containers in Docker if not switch it back from Windows containers to Linux containers.
+If you have the problem `docker pull java:latest` will fail with the error, that it can't use Linux on Windows.
 
-Steps : 
+So, make sure that you use Linux containers in Docker. If not switch it back from Windows containers to Linux containers.
 
-Right click on the Docker symbol in Taskbar and select the option switch to Linux containers. 
+**Steps:** 
 
-![](https://docs.docker.com/docker-for-windows/images/docker-menu-switch.png)
+Right-click on the Docker symbol in Taskbar and select the option switch to Linux containers. 
+
+![Screenshot](https://docs.docker.com/docker-for-windows/images/docker-menu-switch.png)
