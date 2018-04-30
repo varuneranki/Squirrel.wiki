@@ -83,3 +83,7 @@ File "compose\cli\main.py", line 68, in main
 The problem is the IntelliJ terminal in some versions of IntelliJ!. You can follow the issue at https://youtrack.jetbrains.com/issue/IDEA-181817
 
 Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to docker-compose down you can use IntelliJ terminal)
+
+#### Problem during creating the main image - error : no matching manifest for windows/amd64 in the manifest list entries
+
+Make sure that you have Linux containers in Docker if not switch it back from Windows containers to Linux containers.
