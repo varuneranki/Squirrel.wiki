@@ -79,5 +79,5 @@ If your intellij is showing you such kind of error then don't need to be worried
 1. Click on File in intellij.
 1. Now click on open Folder.
 1. Then go to that directory/folder where your project is.
-1. Then open the project folder and open pom.xml "open pom.xml as a project" resp. right click on the `pom.xml` and check, if you can click _add as maven project/ file_
+1. Then open the project folder and open `pom.xml` "open pom.xml as a project" resp. right click on the `pom.xml` and check, if you can click _add as maven project/ file_
 1. It will automatically load all of the mvn dependencies.
