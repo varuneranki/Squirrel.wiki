@@ -48,3 +48,28 @@ OWL Example with RDF graph : https://www.obitko.com/tutorials/ontologies-semanti
 
 
 RULES FOR PROVENANCE ONTOLOGY: http://swib.org/swib13/slides/eckert_swib13_118.pdf
+
+# PROVENANCE ONTOLOGY
+
+We have created Squirrel ontology based on Provenance ontology defined by W3C 
+
+W3C Provenance ontology>  https://www.w3.org/TR/prov-o/
+
+Squirrel Ontology>  https://w3id.org/squirrel/
+
+If you want to define your own predicates, use https://w3id.org/ and create a redirection service using a GitHub pages or your choice of hosting service.
+
+Upon clicking link provided for Squirrel Ontology; it will redirect to https://github.com/varunmaitreya/squirrelontology.github.io 
+
+## Specific Metadata-Models
+### Crawling Activity Successful :
+![](https://github.com/varunmaitreya/Squirrel/blob/1be5deb3b2db41368c1e956b2da7d76179703983/Provenance%20Crawling_Activity_successful.pdf)
+
+https://github.com/varunmaitreya/Squirrel/blob/1be5deb3b2db41368c1e956b2da7d76179703983/Provenance%20Crawling_Activity_successful.pdf
+
+### Crawling Activity Unsuccessful :
+![](https://github.com/varunmaitreya/Squirrel/blob/568f8410a6a05dab12251eef937ac33f73307316/Provenance%20Crawling_Activity_unsuccessfull.pdf)
+
+https://github.com/varunmaitreya/Squirrel/blob/568f8410a6a05dab12251eef937ac33f73307316/Provenance%20Crawling_Activity_unsuccessfull.pdf
+
+
