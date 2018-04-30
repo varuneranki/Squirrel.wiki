@@ -87,3 +87,8 @@ Solution: Open CMD, Power Shell or Git Bash to execute docker-compose up (to doc
 #### Problem during creating the main image - error : no matching manifest for windows/amd64 in the manifest list entries
 
 Make sure that you have Linux containers in Docker if not switch it back from Windows containers to Linux containers.
+
+Steps : 
+
+Right click on the Docker symbol in Taskbar and select the option switch to Linux containers. 
+![](https://docs.docker.com/docker-for-windows/images/docker-menu-switch.png)
