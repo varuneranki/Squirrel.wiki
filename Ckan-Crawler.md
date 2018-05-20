@@ -1,6 +1,7 @@
 CKAN>  https://ckan.org/
 
-CKAN CRAWLER scrapes CKAN metastores and can specifically filter RDF datasets.
+# CKAN CRAWLER 
+It scrapes CKAN metastores and can specifically filter RDF datasets.
 Implemented scrapers are (can be extended, read further):
 * [data.gov](http://catalog.data.gov)
 * [datahub.io](http://datahub.io)
@@ -8,3 +9,14 @@ Implemented scrapers are (can be extended, read further):
 * [publicdata.eu](http://publicdata.eu/)
 
 GitHub repo at https://github.com/dice-group/ckan-aggregator-py is a python project used as a base and is extended to java for a tailored use.  
+
+### ISSUES FACED INTEGRATING PYTHON PROJECT INTO JAVA
+* JYTHON 2.7.1 INCOMPATIBLE WITH UBUNTU 18.04 
+Follow https://bugs.launchpad.net/ubuntu/+source/jython/+bug/1771476
+> USE JYTHON 2.7.0 TEMPORARYLY UNTIL BUGS ARE FIXED.
+* DO NOT SETUP VIRTUALENV AND PYTHON ACCORDING TO https://github.com/dice-group/ckan-aggregator-py 
+> Jython will be enough to handle everything
+* CkanCLient is an outdated library which is replaced by CkanAPI
+> This will have some more issues
+* CkanAPI  needs a correct protocol for URL (http*s*://www.example.com)
+> more information checkout https://github.com/ckan/ckanapi/issues/95
