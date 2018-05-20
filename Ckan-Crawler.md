@@ -12,6 +12,7 @@ GitHub repo at https://github.com/dice-group/ckan-aggregator-py is a python proj
 
 ### ISSUES FACED INTEGRATING PYTHON PROJECT INTO JAVA
 * JYTHON 2.7.1 INCOMPATIBLE WITH UBUNTU 18.04 
+
 Follow https://bugs.launchpad.net/ubuntu/+source/jython/+bug/1771476
 > USE JYTHON 2.7.0 TEMPORARYLY UNTIL BUGS ARE FIXED.
 * DO NOT SETUP VIRTUALENV AND PYTHON ACCORDING TO https://github.com/dice-group/ckan-aggregator-py 
