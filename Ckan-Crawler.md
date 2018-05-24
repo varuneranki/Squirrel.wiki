@@ -21,4 +21,5 @@ Follow https://bugs.launchpad.net/ubuntu/+source/jython/+bug/1771476
 > This will have some more issues
 * CkanAPI  needs a correct protocol for URL (http*s*://www.example.com)
 > more information checkout https://github.com/ckan/ckanapi/issues/95
+
 > also needs to run with sudo for the first time if it's a seperate user
