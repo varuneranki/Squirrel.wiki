@@ -1,4 +1,4 @@
-What is Ontology?
+# What is Ontology?
 
 An ontology (in information science) compartmentalizes the variables needed for some set of computations and establishes the relationships between them.
 
@@ -9,11 +9,11 @@ More details: https://protege.stanford.edu/publications/ontology_development/ont
 Why Ontology?
 
 Some of the reasons are:
-1.        To share common understanding of the structure of information among people or software agents
-2.         To enable reuse of domain knowledge
-3.         To make domain assumptions explicit
-4.         To separate domain knowledge from the operational knowledge
-5.         To analyze domain knowledge
+1.To share common understanding of the structure of information among people or software agents
+2.To enable reuse of domain knowledge
+3.To make domain assumptions explicit
+4.To separate domain knowledge from the operational knowledge
+5.To analyze domain knowledge
 
 
 RDF Schema (RDFS):
@@ -49,7 +49,7 @@ OWL Example with RDF graph : https://www.obitko.com/tutorials/ontologies-semanti
 
 RULES FOR PROVENANCE ONTOLOGY: http://swib.org/swib13/slides/eckert_swib13_118.pdf
 
-# PROVENANCE ONTOLOGY
+## PROVENANCE ONTOLOGY
 
 We have created Squirrel ontology based on Provenance ontology defined by W3C 
 
@@ -66,6 +66,7 @@ Upon clicking link provided for Squirrel Ontology; it will redirect to https://g
 ![](https://github.com/varunmaitreya/Squirrel/blob/1be5deb3b2db41368c1e956b2da7d76179703983/Provenance%20Crawling_Activity_successful.pdf)
 
 https://github.com/varunmaitreya/Squirrel/blob/1be5deb3b2db41368c1e956b2da7d76179703983/Provenance%20Crawling_Activity_successful.pdf
+
 
 ### Crawling Activity Unsuccessful :
 ![](https://github.com/varunmaitreya/Squirrel/blob/568f8410a6a05dab12251eef937ac33f73307316/Provenance%20Crawling_Activity_unsuccessfull.pdf)
