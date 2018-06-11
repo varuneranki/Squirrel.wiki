@@ -40,16 +40,8 @@ Let us first illustrate the use of RDFS vocabulary on an example showing taxonom
 
 List of classes defined and Properties : https://www.obitko.com/tutorials/ontologies-semantic-web/rdf-schema-rdfs.html
 
-Web Ontology Language OWL:
-
-OWL can be only syntactic extension of RDF/RDFS note that RDFS is both syntactic and semantic extension of RDF.
-
-OWL Example with RDF graph : https://www.obitko.com/tutorials/ontologies-semantic-web/owl-example-with-rdf-graph.html
-
-
-RULES FOR PROVENANCE ONTOLOGY: http://swib.org/swib13/slides/eckert_swib13_118.pdf
-
 ## PROVENANCE ONTOLOGY
+RULES FOR PROVENANCE ONTOLOGY: http://swib.org/swib13/slides/eckert_swib13_118.pdf
 
 We have created Squirrel ontology based on Provenance ontology defined by W3C 
 
