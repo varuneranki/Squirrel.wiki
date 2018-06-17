@@ -18,9 +18,11 @@ You can configure the execution of specific Docker containers cia the [yml-file]
 
 1. Start Docker (this takes some minutes)
 1. Go into our SQUIRREL project (see the Dockerfile)
-1. if you're working in the Web branch, take care of the related projects, see this [Makefile](https://github.com/phhei/Squirrel-Webservice/blob/master/Makefile)!
+1. ~~if you're working in the Web branch, take care of the related projects, see this [Makefile](https://github.com/phhei/Squirrel-Webservice/blob/master/Makefile)!~~
 1. build the working java executable file for the main Container: `mvn clean package shade:shade -U -DskipTests -Dmaven.javadoc.skip=true`
+1. if you want to have a completely fresh execution later (_docker-compose_), go into your `[path_to_squirrel]\data\` and delete the content of all non-empty folders, especially of `rethinkdb` and `sparqlHost`
 1. Create the main image: `docker build -t squirrel .`
+1. in addition, if you're working with SPARQL and/ or Web, follow the [ReadMe](https://github.com/varunmaitreya/Squirrel/blob/master/README.md)
 1. Execute SQUIRREL with docker-compose.yml with the help of our SQUIRREL image: `docker-compose -f docker-compose.yml up`
 1. _(only in Windows)_: you will ask to share (file access), accept it. Docker will create some formulas, where you must type in your username and Windows login password. Do it (**only one time in the whole Windows life is sufficient**)
 1. wait
