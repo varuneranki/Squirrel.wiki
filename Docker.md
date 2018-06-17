@@ -29,6 +29,8 @@ You can configure the execution of specific Docker containers cia the [yml-file]
 1. after that, you can execute: `docker-compose -f docker-compose.yml down`
 1. (Quit Docker)
 
+**Hint**: time by time it's recommended because of the huge disk space waste of Docker to **reset** Docker to the state of a fresh installation.
+
 With `docker ps -a`, you can see all your containers _(specific instances/ VMs)_. So, you can check if for example "docker-compose-simulation-scenario1.yml" creates all necessary containers.
 
 You can see all your images _(image of a container)_ with `docker image ls`
