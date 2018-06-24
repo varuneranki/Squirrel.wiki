@@ -23,3 +23,9 @@ Follow https://bugs.launchpad.net/ubuntu/+source/jython/+bug/1771476
 > more information checkout https://github.com/ckan/ckanapi/issues/95
 
 > also needs to run with sudo for the first time if it's a seperate user
+
+
+
+
+communication with rabbitmq
+https://codeburst.io/using-rabbitmq-for-microservices-communication-on-docker-a43840401819
