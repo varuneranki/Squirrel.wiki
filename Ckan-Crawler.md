@@ -29,3 +29,6 @@ Follow https://bugs.launchpad.net/ubuntu/+source/jython/+bug/1771476
 
 communication with rabbitmq
 https://codeburst.io/using-rabbitmq-for-microservices-communication-on-docker-a43840401819
+
+creation of docker image based on ubuntu for installing virtualenv python3
+https://stackoverflow.com/a/49716605/5381788
