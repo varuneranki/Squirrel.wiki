@@ -32,3 +32,7 @@ https://codeburst.io/using-rabbitmq-for-microservices-communication-on-docker-a4
 
 creation of docker image based on ubuntu for installing virtualenv python3
 https://stackoverflow.com/a/49716605/5381788
+
+virtualenvwrapper vs virtualenv
+https://saurabh-kumar.com/blog/virtualenv-vs-virtualenvwrapper.html
+
