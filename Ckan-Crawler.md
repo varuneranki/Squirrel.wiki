@@ -36,3 +36,5 @@ https://stackoverflow.com/a/49716605/5381788
 virtualenvwrapper vs virtualenv
 https://saurabh-kumar.com/blog/virtualenv-vs-virtualenvwrapper.html
 
+postgresql installation failures https://askubuntu.com/a/856122
+
