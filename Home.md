@@ -23,7 +23,6 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
 - Philip ​ Frerk
   - in Slack
 - Matthias​ ​Dürksen
-  - E-Mail: mattdk@mail.upb.de
   - in Slack
 - Abhishek hassan Chandrashekar
   - E-Mail: abhishekhc1993@gmail.com
