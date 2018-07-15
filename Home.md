@@ -48,6 +48,7 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
     - [Rep. to the SquirrelWebObject](https://github.com/phhei/SquirrelWebObject)
     - [Rep. to the Squirrel Vocabulary](https://github.com/varunmaitreya/squirrelontology.github.io.git)
     - [Rep. to the Redirection service of Squirrel Vocabulary](https://github.com/varunmaitreya/w3id.org.git)
+    - [Rep. to the CKAN Crawler](https://github.com/varunmaitreya/CKANCrawler.git)
 
 ### How to GIT-it?
 
