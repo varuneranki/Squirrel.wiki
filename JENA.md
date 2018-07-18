@@ -45,7 +45,7 @@ To stop the container:
 To remove the container:
 `docker rm fuseki`
 
-
+Research Document for JENA-Fuseki:
 [~~creation and integration for apache jena fuseki~~](https://docs.google.com/document/d/1y1eKsilYeaYx2vqt49aBcpe-suaiRsX7CfZGFGEjZVg/edit?usp=sharing)
 
 #### Issue of lost data after restart (Volume Binding)
