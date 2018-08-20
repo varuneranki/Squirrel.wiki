@@ -5,9 +5,7 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
 ## Project members
 
 - [**Philipp Heinisch**](https://philippheinisch.de)
-  - E-Mail: philipp.heinisch@googlemail.com
-  - Tel: 015253436892
-  - in Slack
+  - project leader is away :\
 - Varun ​Eranki
   - E-Mail: varun.maitreya@gmail.com
   - Tel: 17640436402
