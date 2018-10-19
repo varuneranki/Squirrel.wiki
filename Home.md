@@ -36,10 +36,10 @@ Welcome to the Wiki of our Subgroup. Here you should find all information about 
 
 1. [Google Drive](https://drive.google.com/open?id=0B1DPeuQ_uqmsU1JyTVBCSmN4b0U)
   - [Prerequirements](https://goo.gl/yAorQC)
-1. [Kanboard](https://kanboard.cs.uni-paderborn.de/login)
-  - Click on the login with the gitlab account whenever you login.
 1. [Slack](https://247factchecking.slack.com/messages/C7G7E0Y0N/)
 1. [Taiga](https://tree.taiga.io/project/philipf-pg/)
+1. [Kanboard](https://kanboard.cs.uni-paderborn.de/login)
+  - Click on the login with the gitlab account whenever you login.
 1. GIT
   - [Michael's Repository](https://github.com/dice-group/Squirrel)
   - [our Repository](https://github.com/varunmaitreya/Squirrel)
